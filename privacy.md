@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Musubi Privacy Policy
 
-**Effective date:** 13 November 2026
+**Effective date:** 28 November 2026
 **Operator:** Mari Okabe, Victoria, Australia ("we", "us")
 **Contact:** musubi.musubi25@gmail.com
 
@@ -131,14 +131,13 @@ California law.
 
 ## 7. Children
 
-Musubi is for people aged 13 and over. If you live in the United States, it
-is for people aged 18 and over. You must confirm you meet the age for where
-you live to create an account. If you are under 18, you need a parent or
-guardian's permission to use the app.
+Musubi is for people aged 13 and over. You must confirm you are 13 or older
+to create an account. If you are under 18, you need a parent or guardian's
+permission to use the app.
 
-We do not knowingly collect personal information from children under 13, or
-from people under 18 in the United States. If we learn that an account
-belongs to someone below the minimum age, we delete it. If you believe
+We do not knowingly collect personal information from children under 13. If
+we learn that an account belongs to someone below the minimum age, we delete
+it. If you believe
 someone below the minimum age has given us information, contact
 musubi.musubi25@gmail.com and we will delete it.
 

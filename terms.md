@@ -5,7 +5,7 @@ permalink: /terms/
 
 # Musubi Terms of Service
 
-**Effective date:** 13 November 2026
+**Effective date:** 28 November 2026
 **Operator:** Mari Okabe, Victoria, Australia ("we", "us")
 
 By creating an account or using Musubi ("the app"), you agree to these Terms
@@ -14,9 +14,10 @@ information. If you don't agree, don't use the app.
 
 ## 1. Eligibility
 
-You must be at least 13 years old to use the app. If you live in the United
-States, you must be 18 or older. If you are under 18, you confirm a parent or
-guardian has agreed to these Terms.
+You must be at least 13 years old to use the app. If you are under 18, you
+confirm a parent or guardian has agreed to these Terms. The app is offered
+only through the Australian App Store and is intended for people in
+Australia.
 
 ## 2. Your account
 
@@ -33,11 +34,10 @@ content at any time. The app is an educational aid; we do not guarantee any
 particular learning outcome or exam result (for example JLPT results), or that
 content is error-free.
 
-**Beta.** Musubi is currently a pre-release beta. It may have bugs, your
-progress may be reset or lost, and we may pause or end the beta at any time.
-The beta is free. Some features that are free now may need payment later; we
-will tell you before that happens, and you will never be charged without
-choosing to buy.
+**Price.** The app is currently free to use. We may introduce paid features
+or limits on free use in future. If a feature you use for free will become
+paid or limited, we will tell you in the app or by email at least 14 days
+before it happens, and you will never be charged without choosing to buy.
 
 ## 4. Acceptable use
 
