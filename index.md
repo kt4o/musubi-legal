@@ -1,8 +1,8 @@
 ---
-title: Musubi
+title: Hagumi
 ---
 
-# Musubi
+# Hagumi
 
 A Japanese learning app.
 

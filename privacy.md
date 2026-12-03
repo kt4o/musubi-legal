@@ -3,13 +3,13 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 
-# Musubi Privacy Policy
+# Hagumi Privacy Policy
 
-**Effective date:** 28 November 2026
+**Effective date:** 4 December 2026
 **Operator:** Mari Okabe, Victoria, Australia ("we", "us")
 **Contact:** musubi.musubi25@gmail.com
 
-Musubi ("the app") is a Japanese-learning app. This policy explains what
+Hagumi ("the app") is a Japanese-learning app. This policy explains what
 information we collect, why, and the choices you have.
 
 ## 1. Information we collect
@@ -131,7 +131,7 @@ California law.
 
 ## 7. Children
 
-Musubi is for people aged 13 and over. You must confirm you are 13 or older
+Hagumi is for people aged 13 and over. You must confirm you are 13 or older
 to create an account. If you are under 18, you need a parent or guardian's
 permission to use the app.
 

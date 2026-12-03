@@ -3,12 +3,12 @@ title: Terms of Service
 permalink: /terms/
 ---
 
-# Musubi Terms of Service
+# Hagumi Terms of Service
 
-**Effective date:** 28 November 2026
+**Effective date:** 4 December 2026
 **Operator:** Mari Okabe, Victoria, Australia ("we", "us")
 
-By creating an account or using Musubi ("the app"), you agree to these Terms
+By creating an account or using Hagumi ("the app"), you agree to these Terms
 and acknowledge our Privacy Policy, which explains how we handle your
 information. If you don't agree, don't use the app.
 
@@ -28,7 +28,7 @@ Settings.
 
 ## 3. The service
 
-Musubi provides Japanese-learning content (kana, kanji, vocabulary, grammar)
+Hagumi provides Japanese-learning content (kana, kanji, vocabulary, grammar)
 and spaced-repetition review tools. We may change, add or remove features and
 content at any time. The app is an educational aid; we do not guarantee any
 particular learning outcome or exam result (for example JLPT results), or that
@@ -106,7 +106,7 @@ the mandatory consumer laws of the country where you live.
 If you downloaded the app from the Apple App Store or through TestFlight, your licence to use the
 app itself is governed by Apple's
 [Standard Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/),
-and these Terms govern your use of the Musubi service. If the two conflict
+and these Terms govern your use of the Hagumi service. If the two conflict
 about your licence to use the app, Apple's agreement applies.
 
 Apple and Google are not parties to these Terms and have no obligation to
