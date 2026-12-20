@@ -5,7 +5,7 @@ permalink: /terms/
 
 # Hagumi Terms of Service
 
-**Effective date:** 4 December 2026
+**Effective date:** 20 December 2026
 **Operator:** Mari Okabe, Victoria, Australia ("we", "us")
 
 By creating an account or using Hagumi ("the app"), you agree to these Terms
@@ -22,7 +22,7 @@ Australia.
 ## 2. Your account
 
 Provide accurate information and keep your sign-in details secure. You are
-responsible for activity under your account. Tell us promptly at musubi.musubi25@gmail.com
+responsible for activity under your account. Tell us promptly at contact@hagumi.app
 if you suspect unauthorized use. You can delete your account at any time in
 Settings.
 
@@ -52,7 +52,7 @@ The app, its design and our original content are owned by us or our licensors
 and licensed to you for personal, non-commercial learning use. Some content is
 derived from open sources under their own licenses, including KanjiVG
 (CC BY-SA), JMdict/KANJIDIC2 (EDRDG, CC BY-SA 4.0), the Tatoeba Project
-(CC BY 2.0 FR), jlpt-word-list (MIT) and the tanos.co.uk JLPT lists (CC BY). Credits and license links are in the app under Credits. Nothing
+(CC BY 2.0 FR, a few example sentences), jlpt-word-list (MIT) and the tanos.co.uk JLPT lists (CC BY). Credits and license links are in the app under Credits. Nothing
 in these Terms restricts rights you have under those licenses for the
 underlying data.
 
@@ -123,4 +123,4 @@ and delete your account.
 
 ## 13. Contact
 
-Mari Okabe — musubi.musubi25@gmail.com
+Mari Okabe — contact@hagumi.app

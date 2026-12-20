@@ -5,9 +5,9 @@ permalink: /privacy/
 
 # Hagumi Privacy Policy
 
-**Effective date:** 4 December 2026
+**Effective date:** 20 December 2026
 **Operator:** Mari Okabe, Victoria, Australia ("we", "us")
-**Contact:** musubi.musubi25@gmail.com
+**Contact:** contact@hagumi.app
 
 Hagumi ("the app") is a Japanese-learning app. This policy explains what
 information we collect, why, and the choices you have.
@@ -87,8 +87,9 @@ you.
   information).
 - **Railway** — hosts our API servers (and their request logs).
 - **Neon** — hosts our database (account and learning data).
-- **Apple** — app distribution through TestFlight and the App Store.
-- **Google** — email (Gmail), for messages you send to our contact address.
+- **Apple** — app distribution through TestFlight and the App Store, and email
+  (iCloud Mail), for messages you send to our contact address.
+- **Google** — email (Gmail), for messages sent to our previous contact address.
 
 These providers may store and process data in countries other than yours,
 mainly the United States. Where required, we rely on appropriate safeguards such as
@@ -106,22 +107,22 @@ automatically within 150 days.
 Survey answers are deleted when you delete your account. Otherwise we keep
 them only while we need them, and no later than 12 months after the survey
 closes. You can ask us to see or delete your answers at any time by emailing
-musubi.musubi25@gmail.com.
+contact@hagumi.app.
 
 We keep emails and the bug reports in them only as long as we need them to
 reply, fix the issue or improve the app. You can email
-musubi.musubi25@gmail.com to ask us to delete them sooner.
+contact@hagumi.app to ask us to delete them sooner.
 
 ## 6. Your rights
 
 Depending on where you live (for example under GDPR, UK GDPR or CCPA/CPRA), you
 may have the right to access, correct, delete, export or restrict use of your
 personal information, to object to processing, and to withdraw consent. You can
-delete your account in the app; for any other request, email musubi.musubi25@gmail.com.
+delete your account in the app; for any other request, email contact@hagumi.app.
 We will respond within the time required by law.
 
 **Complaints.** If you think we have mishandled your personal information,
-email musubi.musubi25@gmail.com and tell us what happened. We will look into
+email contact@hagumi.app and tell us what happened. We will look into
 it and reply within 30 days. If you are unhappy with our response, you may
 complain to your local data-protection authority; in Australia, that is the
 Office of the Australian Information Commissioner (oaic.gov.au).
@@ -139,7 +140,7 @@ We do not knowingly collect personal information from children under 13. If
 we learn that an account belongs to someone below the minimum age, we delete
 it. If you believe
 someone below the minimum age has given us information, contact
-musubi.musubi25@gmail.com and we will delete it.
+contact@hagumi.app and we will delete it.
 
 ## 8. Security
 
@@ -154,4 +155,4 @@ effective date; for material changes we will notify you in the app or by email.
 ## 10. Contact
 
 Mari Okabe
-musubi.musubi25@gmail.com
+contact@hagumi.app
